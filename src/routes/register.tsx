@@ -12,10 +12,14 @@ export const Route = createFileRoute("/register")({
         content:
           "Register your team for the 5th Meridian National Arbitration Moot, November 2026. Teams of three, open to law students nationwide.",
       },
-      { property: "og:title", content: "Register a Team — Meridian National Arbitration Moot 2026" },
+      {
+        property: "og:title",
+        content: "Register a Team — Meridian National Arbitration Moot 2026",
+      },
       {
         property: "og:description",
-        content: "Team details, institution and category — takes about three minutes.",
+        content:
+          "Team details, institution and category — takes about three minutes.",
       },
     ],
   }),
@@ -41,13 +45,14 @@ function Register() {
           <div className="max-w-2xl rounded-2xl border border-border bg-card p-8">
             <CheckCircle2 className="size-8 text-accent" />
             <h2 className="mt-4 text-2xl">
-              {team ? `${team},` : "Your team"} is registered for the 5th Meridian National
-              Arbitration Moot.
+              {team ? `${team},` : "Your team"} is registered for the 5th
+              Meridian National Arbitration Moot.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              A confirmation is on its way to the email you gave us, with the rulebook, the
-              moot problem and the payment details. If it hasn't arrived within a day, write
-              to us at meridian@ashgrovenlu.edu and we'll sort it out.
+              A confirmation is on its way to the email you gave us, with the
+              rulebook, the moot problem and the payment details. If it hasn't
+              arrived within a day, write to us at meridian@ashgrovenlu.edu and
+              we'll sort it out.
             </p>
             <button
               type="button"
@@ -87,19 +92,41 @@ function Register() {
             <div className="grid gap-5 sm:grid-cols-2">
               <label className="block text-sm">
                 Institution name
-                <input name="institution" required maxLength={120} className={field} placeholder="Whitfield Law College" />
+                <input
+                  name="institution"
+                  required
+                  maxLength={120}
+                  className={field}
+                  placeholder="Whitfield Law College"
+                />
               </label>
               <label className="block text-sm">
                 City
-                <input name="city" required maxLength={80} className={field} placeholder="Ashgrove" />
+                <input
+                  name="city"
+                  required
+                  maxLength={80}
+                  className={field}
+                  placeholder="Ashgrove"
+                />
               </label>
               <label className="block text-sm">
                 Team code (if your college gave you one)
-                <input name="code" maxLength={20} className={field} placeholder="Optional" />
+                <input
+                  name="code"
+                  maxLength={20}
+                  className={field}
+                  placeholder="Optional"
+                />
               </label>
               <label className="block text-sm">
                 Category
-                <select name="category" required className={field} defaultValue="five-year">
+                <select
+                  name="category"
+                  required
+                  className={field}
+                  defaultValue="five-year"
+                >
                   <option value="five-year">Five-year programme</option>
                   <option value="three-year">Three-year programme</option>
                   <option value="llm">LL.M.</option>
@@ -115,19 +142,43 @@ function Register() {
             <div className="grid gap-5 sm:grid-cols-2">
               <label className="block text-sm">
                 Speaker 1
-                <input name="speaker1" required maxLength={100} className={field} placeholder="Full name" />
+                <input
+                  name="speaker1"
+                  required
+                  maxLength={100}
+                  className={field}
+                  placeholder="Full name"
+                />
               </label>
               <label className="block text-sm">
                 Speaker 2
-                <input name="speaker2" required maxLength={100} className={field} placeholder="Full name" />
+                <input
+                  name="speaker2"
+                  required
+                  maxLength={100}
+                  className={field}
+                  placeholder="Full name"
+                />
               </label>
               <label className="block text-sm">
                 Researcher
-                <input name="researcher" required maxLength={100} className={field} placeholder="Full name" />
+                <input
+                  name="researcher"
+                  required
+                  maxLength={100}
+                  className={field}
+                  placeholder="Full name"
+                />
               </label>
               <label className="block text-sm">
                 Year of study
-                <input name="year" required maxLength={20} className={field} placeholder="e.g. 3rd year" />
+                <input
+                  name="year"
+                  required
+                  maxLength={20}
+                  className={field}
+                  placeholder="e.g. 3rd year"
+                />
               </label>
             </div>
           </fieldset>
@@ -139,15 +190,34 @@ function Register() {
             <div className="grid gap-5 sm:grid-cols-2">
               <label className="block text-sm">
                 Email
-                <input type="email" name="email" required maxLength={255} className={field} placeholder="you@college.edu" />
+                <input
+                  type="email"
+                  name="email"
+                  required
+                  maxLength={255}
+                  className={field}
+                  placeholder="you@college.edu"
+                />
               </label>
               <label className="block text-sm">
                 Phone
-                <input name="phone" required maxLength={20} className={field} placeholder="10-digit number" />
+                <input
+                  name="phone"
+                  required
+                  maxLength={20}
+                  className={field}
+                  placeholder="10-digit number"
+                />
               </label>
               <label className="block text-sm sm:col-span-2">
                 Anything we should know?
-                <textarea name="notes" rows={3} maxLength={600} className={field} placeholder="Travel, accessibility, dietary needs — anything at all." />
+                <textarea
+                  name="notes"
+                  rows={3}
+                  maxLength={600}
+                  className={field}
+                  placeholder="Travel, accessibility, dietary needs — anything at all."
+                />
               </label>
             </div>
           </fieldset>

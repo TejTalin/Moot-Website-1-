@@ -14,9 +14,10 @@ export function DisclaimerBanner() {
     <div className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-card/95 backdrop-blur">
       <div className="container-page flex flex-wrap items-center gap-4 py-3 text-xs leading-relaxed text-muted-foreground">
         <p className="min-w-[16rem] flex-1">
-          A quick note, as required by the Bar Council of India: nothing on this website is
-          advertising, soliciting or an invitation for legal work. It is a student society
-          page, shared purely for information about our moots and activities.
+          A quick note, as required by the Bar Council of India: nothing on this
+          website is advertising, soliciting or an invitation for legal work. It
+          is a student society page, shared purely for information about our
+          moots and activities.
         </p>
         <button
           type="button"

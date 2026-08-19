@@ -12,7 +12,10 @@ export const Route = createFileRoute("/moots/$slug")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Edition not found — Meridian Moot Court Society" }, { name: "robots", content: "noindex" }],
+        meta: [
+          { title: "Edition not found — Meridian Moot Court Society" },
+          { name: "robots", content: "noindex" },
+        ],
       };
     }
     const { edition } = loaderData;
@@ -22,7 +25,10 @@ export const Route = createFileRoute("/moots/$slug")({
         { title: `${title} — Meridian Moot Court Society` },
         { name: "description", content: `${edition.theme}. ${edition.dates}.` },
         { property: "og:title", content: title },
-        { property: "og:description", content: `${edition.theme}. ${edition.dates}.` },
+        {
+          property: "og:description",
+          content: `${edition.theme}. ${edition.dates}.`,
+        },
       ],
     };
   },
@@ -41,13 +47,18 @@ function EditionPage() {
       />
 
       <section className="container-page py-16">
-        <Link to="/moots" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent">
+        <Link
+          to="/moots"
+          className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-accent"
+        >
           <ArrowLeft className="size-4" /> All editions
         </Link>
 
         <div className="mt-8 grid gap-10 lg:grid-cols-[1.4fr_1fr]">
           <div className="space-y-8">
-            <p className="text-lg leading-relaxed text-muted-foreground">{edition.blurb}</p>
+            <p className="text-lg leading-relaxed text-muted-foreground">
+              {edition.blurb}
+            </p>
 
             <div className="rounded-2xl border border-border bg-surface p-7">
               <h2 className="text-lg">Who can take part</h2>
@@ -60,12 +71,17 @@ function EditionPage() {
               <div className="rounded-2xl border border-border bg-card p-7">
                 <h2 className="text-lg">How it finished</h2>
                 <dl className="mt-4 divide-y divide-border">
-                  {edition.results.map((r: { label: string; value: string }) => (
-                    <div key={r.label} className="flex flex-wrap justify-between gap-2 py-3 text-sm">
-                      <dt className="text-muted-foreground">{r.label}</dt>
-                      <dd className="font-medium">{r.value}</dd>
-                    </div>
-                  ))}
+                  {edition.results.map(
+                    (r: { label: string; value: string }) => (
+                      <div
+                        key={r.label}
+                        className="flex flex-wrap justify-between gap-2 py-3 text-sm"
+                      >
+                        <dt className="text-muted-foreground">{r.label}</dt>
+                        <dd className="font-medium">{r.value}</dd>
+                      </div>
+                    ),
+                  )}
                 </dl>
               </div>
             )}
@@ -73,7 +89,9 @@ function EditionPage() {
 
           <aside className="space-y-5">
             <div className="rounded-2xl border border-border bg-card p-7">
-              <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">Dates</p>
+              <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
+                Dates
+              </p>
               <p className="mt-2 text-xl">{edition.dates}</p>
               {edition.status === "upcoming" ? (
                 <Link
@@ -84,26 +102,40 @@ function EditionPage() {
                 </Link>
               ) : (
                 <p className="mt-6 rounded-lg bg-surface px-4 py-3 text-sm text-muted-foreground">
-                  This edition has wrapped up. Everything from it lives in the archive.
+                  This edition has wrapped up. Everything from it lives in the
+                  archive.
                 </p>
               )}
             </div>
 
             <div className="rounded-2xl border border-border p-7">
-              <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">Documents</p>
+              <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
+                Documents
+              </p>
               <ul className="mt-4 space-y-3 text-sm">
                 <li>
-                  <a href="#" className="flex items-center gap-2 hover:text-accent">
-                    <FileText className="size-4 text-accent" /> {edition.rulebook}
+                  <a
+                    href="#"
+                    className="flex items-center gap-2 hover:text-accent"
+                  >
+                    <FileText className="size-4 text-accent" />{" "}
+                    {edition.rulebook}
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="flex items-center gap-2 hover:text-accent">
-                    <Download className="size-4 text-accent" /> {edition.memorialGuidelines}
+                  <a
+                    href="#"
+                    className="flex items-center gap-2 hover:text-accent"
+                  >
+                    <Download className="size-4 text-accent" />{" "}
+                    {edition.memorialGuidelines}
                   </a>
                 </li>
               </ul>
-              <Link to="/resources" className="mt-5 inline-block text-sm text-muted-foreground hover:text-accent">
+              <Link
+                to="/resources"
+                className="mt-5 inline-block text-sm text-muted-foreground hover:text-accent"
+              >
                 All resources →
               </Link>
             </div>
