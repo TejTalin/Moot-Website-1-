@@ -11,7 +11,10 @@ export const Route = createFileRoute("/gallery")({
         content:
           "Photographs from past editions of the Meridian National Arbitration Moot, and the alumni who built the society.",
       },
-      { property: "og:title", content: "Gallery & Alumni — Meridian Moot Court Society" },
+      {
+        property: "og:title",
+        content: "Gallery & Alumni — Meridian Moot Court Society",
+      },
       {
         property: "og:description",
         content: "Ten years of rounds, finals and the people behind them.",
@@ -51,7 +54,9 @@ function Gallery() {
               }`}
             >
               <div className="grid aspect-[4/3] place-items-center">
-                <span className="font-display text-3xl text-muted-foreground/40">{m.year}</span>
+                <span className="font-display text-3xl text-muted-foreground/40">
+                  {m.year}
+                </span>
               </div>
               <figcaption className="border-t border-border bg-card px-4 py-3 text-sm text-muted-foreground">
                 {m.caption}
@@ -65,12 +70,16 @@ function Gallery() {
             Alumni
           </h2>
           <p className="mt-3 max-w-2xl text-muted-foreground">
-            The people who set this up and kept it going. Many still judge our practice
-            rounds — usually over a video call, usually at short notice.
+            The people who set this up and kept it going. Many still judge our
+            practice rounds — usually over a video call, usually at short
+            notice.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {alumni.map((a) => (
-              <div key={a.name} className="rounded-2xl border border-border bg-card p-6">
+              <div
+                key={a.name}
+                className="rounded-2xl border border-border bg-card p-6"
+              >
                 <p className="text-lg font-semibold">{a.name}</p>
                 <p className="mt-1 text-xs uppercase tracking-[0.14em] text-muted-foreground">
                   {a.year}

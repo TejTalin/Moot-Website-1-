@@ -6,7 +6,9 @@ import { editions } from "../lib/site-data";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Meridian Moot Court Society — Ashgrove National Law University" },
+      {
+        title: "Meridian Moot Court Society — Ashgrove National Law University",
+      },
       {
         name: "description",
         content:
@@ -14,7 +16,8 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "Meridian Moot Court Society — Ashgrove National Law University",
+        content:
+          "Meridian Moot Court Society — Ashgrove National Law University",
       },
       {
         property: "og:description",
@@ -69,7 +72,8 @@ function Home() {
             5th Meridian National Arbitration Moot, 2026
           </h2>
           <p className="mt-3 text-sm text-muted-foreground">
-            {flagship.theme} · {flagship.dates}. Open to law students across the country.
+            {flagship.theme} · {flagship.dates}. Open to law students across the
+            country.
           </p>
           <Link
             to="/moots/$slug"
@@ -88,8 +92,8 @@ function Home() {
             Semi-Finalists — Justice Kavanagh Memorial Moot, 2025
           </h2>
           <p className="mt-3 text-sm opacity-80">
-            Our team argued through four rounds and came home with a lot of notes, a lot of
-            pride, and a plan for next year.
+            Our team argued through four rounds and came home with a lot of
+            notes, a lot of pride, and a plan for next year.
           </p>
           <Link
             to="/achievements"
@@ -112,21 +116,22 @@ function Home() {
           </div>
           <div className="space-y-5 text-base leading-relaxed text-muted-foreground">
             <p>
-              In 2016, a group of final-year students at Ashgrove NLU kept booking the same
-              empty classroom to run practice rounds for each other. There was no coaching,
-              no archive of old problems, and no one to tell them whether an argument
-              landed. So they built one — a proper home for moot training on campus.
+              In 2016, a group of final-year students at Ashgrove NLU kept
+              booking the same empty classroom to run practice rounds for each
+              other. There was no coaching, no archive of old problems, and no
+              one to tell them whether an argument landed. So they built one — a
+              proper home for moot training on campus.
             </p>
             <p>
-              Ten years on, Meridian runs its own national competition, the Meridian
-              National Arbitration Moot, and sends teams to moots across the country. We
-              train first-years from scratch every August, keep every problem and memorial
-              we have ever written, and hand the whole thing over to the next committee each
-              year.
+              Ten years on, Meridian runs its own national competition, the
+              Meridian National Arbitration Moot, and sends teams to moots
+              across the country. We train first-years from scratch every
+              August, keep every problem and memorial we have ever written, and
+              hand the whole thing over to the next committee each year.
             </p>
             <p className="text-foreground">
-              If you are a student here and want to try mooting, you do not need experience.
-              Just turn up.
+              If you are a student here and want to try mooting, you do not need
+              experience. Just turn up.
             </p>
           </div>
         </div>

@@ -7,8 +7,8 @@ export function SiteFooter() {
         <div>
           <h3 className="text-lg">Meridian Moot Court Society</h3>
           <p className="mt-2 max-w-xs text-sm text-muted-foreground">
-            The moot court and dispute resolution committee of Ashgrove National Law
-            University. Since 2016.
+            The moot court and dispute resolution committee of Ashgrove National
+            Law University. Since 2016.
           </p>
         </div>
         <div className="text-sm">
@@ -47,10 +47,13 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-border">
         <div className="container-page flex flex-wrap justify-between gap-3 py-5 text-xs text-muted-foreground">
-          <p>© {new Date().getFullYear()} Meridian Moot Court Society. Student-run.</p>
           <p>
-            This website is informational only and does not constitute advertising or
-            solicitation.
+            © {new Date().getFullYear()} Meridian Moot Court Society.
+            Student-run.
+          </p>
+          <p>
+            This website is informational only and does not constitute
+            advertising or solicitation.
           </p>
         </div>
       </div>

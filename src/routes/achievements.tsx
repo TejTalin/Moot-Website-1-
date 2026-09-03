@@ -11,10 +11,14 @@ export const Route = createFileRoute("/achievements")({
         content:
           "A permanent record of Meridian results: winners, best memorials and best speakers, edition by edition, plus our results at outside moots.",
       },
-      { property: "og:title", content: "Achievements & Results Archive — Meridian" },
+      {
+        property: "og:title",
+        content: "Achievements & Results Archive — Meridian",
+      },
       {
         property: "og:description",
-        content: "Winners, memorials and speakers, kept year by year since 2016.",
+        content:
+          "Winners, memorials and speakers, kept year by year since 2016.",
       },
     ],
   }),
@@ -38,7 +42,10 @@ function Achievements() {
         </h2>
         <div className="mt-6 overflow-hidden rounded-2xl border border-border">
           {past.map((e) => (
-            <div key={e.slug} className="border-b border-border last:border-0 bg-card p-7">
+            <div
+              key={e.slug}
+              className="border-b border-border last:border-0 bg-card p-7"
+            >
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="text-xl">
                   {e.edition} ({e.year})
@@ -64,8 +71,13 @@ function Achievements() {
         </h2>
         <div className="mt-6 space-y-6">
           {externalResults.map((group) => (
-            <div key={group.year} className="grid gap-4 border-t border-border pt-6 md:grid-cols-[8rem_1fr]">
-              <p className="font-display text-2xl text-muted-foreground">{group.year}</p>
+            <div
+              key={group.year}
+              className="grid gap-4 border-t border-border pt-6 md:grid-cols-[8rem_1fr]"
+            >
+              <p className="font-display text-2xl text-muted-foreground">
+                {group.year}
+              </p>
               <ul className="space-y-2">
                 {group.entries.map((entry) => (
                   <li key={entry} className="text-base">

@@ -11,7 +11,10 @@ export const Route = createFileRoute("/team")({
         content:
           "Meet the students running Meridian this year — convenor, vice convenor, treasurer, editorial, training and outreach.",
       },
-      { property: "og:title", content: "Executive Committee — Meridian Moot Court Society" },
+      {
+        property: "og:title",
+        content: "Executive Committee — Meridian Moot Court Society",
+      },
       {
         property: "og:description",
         content: "The 2026 committee, and how to reach any of us.",
@@ -46,7 +49,9 @@ function Team() {
                 </span>
               </div>
               <div className="p-6">
-                <p className="text-xs uppercase tracking-[0.16em] text-accent">{m.role}</p>
+                <p className="text-xs uppercase tracking-[0.16em] text-accent">
+                  {m.role}
+                </p>
                 <h2 className="mt-2 text-xl">{m.name}</h2>
                 <p className="mt-2 text-sm text-muted-foreground">{m.bio}</p>
               </div>

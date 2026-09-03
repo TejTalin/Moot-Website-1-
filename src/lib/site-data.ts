@@ -88,7 +88,9 @@ export const externalResults = [
   },
   {
     year: 2023,
-    entries: ["Best Memorial (Respondent) — Ellinwood Constitutional Law Moot, 2023"],
+    entries: [
+      "Best Memorial (Respondent) — Ellinwood Constitutional Law Moot, 2023",
+    ],
   },
 ];
 
@@ -106,7 +108,11 @@ export const sponsors = [
   {
     tier: "Associate Partner",
     note: "Prizes, hospitality and student outreach.",
-    names: ["Marlowe & Kite", "Ferndale Legal Publishing", "Ravensworth Advisory"],
+    names: [
+      "Marlowe & Kite",
+      "Ferndale Legal Publishing",
+      "Ravensworth Advisory",
+    ],
   },
 ];
 
@@ -144,8 +150,24 @@ export const committee = [
 ];
 
 export const alumni = [
-  { name: "Ishaan Grover", year: "Class of 2019", now: "Disputes associate, Bengaluru" },
-  { name: "Riya Kapadia", year: "Class of 2020", now: "Judicial clerk, High Court" },
-  { name: "Nikhil Sarin", year: "Class of 2021", now: "LL.M. candidate, arbitration" },
-  { name: "Aarushi Menon", year: "Class of 2022", now: "In-house counsel, energy sector" },
+  {
+    name: "Ishaan Grover",
+    year: "Class of 2019",
+    now: "Disputes associate, Bengaluru",
+  },
+  {
+    name: "Riya Kapadia",
+    year: "Class of 2020",
+    now: "Judicial clerk, High Court",
+  },
+  {
+    name: "Nikhil Sarin",
+    year: "Class of 2021",
+    now: "LL.M. candidate, arbitration",
+  },
+  {
+    name: "Aarushi Menon",
+    year: "Class of 2022",
+    now: "In-house counsel, energy sector",
+  },
 ];

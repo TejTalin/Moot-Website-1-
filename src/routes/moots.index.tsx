@@ -12,10 +12,14 @@ export const Route = createFileRoute("/moots/")({
         content:
           "The Meridian National Arbitration Moot, edition by edition — themes, dates, eligibility and registration.",
       },
-      { property: "og:title", content: "Our Moots — Meridian Moot Court Society" },
+      {
+        property: "og:title",
+        content: "Our Moots — Meridian Moot Court Society",
+      },
       {
         property: "og:description",
-        content: "Every edition of the Meridian National Arbitration Moot, past and upcoming.",
+        content:
+          "Every edition of the Meridian National Arbitration Moot, past and upcoming.",
       },
     ],
   }),
@@ -40,7 +44,15 @@ function MootsIndex() {
         </h2>
         <div className="mt-6 space-y-5">
           {upcoming.map((e) => (
-            <EditionCard key={e.slug} slug={e.slug} title={`${e.edition} · ${e.title}`} theme={e.theme} dates={e.dates} blurb={e.blurb} featured />
+            <EditionCard
+              key={e.slug}
+              slug={e.slug}
+              title={`${e.edition} · ${e.title}`}
+              theme={e.theme}
+              dates={e.dates}
+              blurb={e.blurb}
+              featured
+            />
           ))}
         </div>
 
@@ -49,7 +61,14 @@ function MootsIndex() {
         </h2>
         <div className="mt-6 grid gap-5 md:grid-cols-2">
           {past.map((e) => (
-            <EditionCard key={e.slug} slug={e.slug} title={`${e.edition} · ${e.title}`} theme={e.theme} dates={e.dates} blurb={e.blurb} />
+            <EditionCard
+              key={e.slug}
+              slug={e.slug}
+              title={`${e.edition} · ${e.title}`}
+              theme={e.theme}
+              dates={e.dates}
+              blurb={e.blurb}
+            />
           ))}
         </div>
       </section>
@@ -80,7 +99,9 @@ function EditionCard({
         featured ? "bg-card" : "bg-surface"
       }`}
     >
-      <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{dates}</p>
+      <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
+        {dates}
+      </p>
       <h3 className={featured ? "mt-3 text-3xl" : "mt-3 text-xl"}>{title}</h3>
       <p className="mt-2 text-base text-accent">{theme}</p>
       <p className="mt-4 max-w-2xl text-sm text-muted-foreground">{blurb}</p>

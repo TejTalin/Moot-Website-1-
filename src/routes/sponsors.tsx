@@ -11,10 +11,14 @@ export const Route = createFileRoute("/sponsors")({
         content:
           "The firms and chambers who back the Meridian National Arbitration Moot as title, knowledge and associate partners.",
       },
-      { property: "og:title", content: "Sponsors & Knowledge Partners — Meridian" },
+      {
+        property: "og:title",
+        content: "Sponsors & Knowledge Partners — Meridian",
+      },
       {
         property: "og:description",
-        content: "Partner with a national moot that reaches 40+ law schools each year.",
+        content:
+          "Partner with a national moot that reaches 40+ law schools each year.",
       },
     ],
   }),
@@ -37,7 +41,10 @@ function Sponsors() {
             ["126", "students through our training rounds"],
             ["10", "years of the society"],
           ].map(([n, label]) => (
-            <div key={label} className="rounded-2xl border border-border bg-surface p-7">
+            <div
+              key={label}
+              className="rounded-2xl border border-border bg-surface p-7"
+            >
               <p className="font-display text-4xl text-accent">{n}</p>
               <p className="mt-2 text-sm text-muted-foreground">{label}</p>
             </div>
@@ -53,7 +60,9 @@ function Sponsors() {
               </div>
               <div
                 className={`mt-6 grid gap-4 ${
-                  tier.names.length === 1 ? "sm:grid-cols-1" : "sm:grid-cols-2 lg:grid-cols-3"
+                  tier.names.length === 1
+                    ? "sm:grid-cols-1"
+                    : "sm:grid-cols-2 lg:grid-cols-3"
                 }`}
               >
                 {tier.names.map((name) => (
@@ -65,7 +74,9 @@ function Sponsors() {
                   >
                     <span
                       className={`font-display tracking-tight ${
-                        tier.names.length === 1 ? "text-3xl md:text-4xl" : "text-xl"
+                        tier.names.length === 1
+                          ? "text-3xl md:text-4xl"
+                          : "text-xl"
                       }`}
                     >
                       {name}
@@ -80,8 +91,9 @@ function Sponsors() {
         <div className="mt-16 rounded-2xl border border-border bg-primary p-10 text-primary-foreground">
           <h2 className="text-3xl">Want to partner with us for 2026?</h2>
           <p className="mt-3 max-w-2xl text-sm opacity-80">
-            We'll send you a short deck with tiers, reach and exactly where your name shows
-            up. No long forms, and a real student on the other end of the email.
+            We'll send you a short deck with tiers, reach and exactly where your
+            name shows up. No long forms, and a real student on the other end of
+            the email.
           </p>
           <Link
             to="/contact"

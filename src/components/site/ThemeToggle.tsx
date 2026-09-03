@@ -29,7 +29,9 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+      aria-label={
+        theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
+      }
       className="inline-flex size-9 items-center justify-center rounded-full border border-border bg-card/70 text-foreground transition-colors hover:border-accent hover:text-accent"
     >
       {mounted && theme === "dark" ? (

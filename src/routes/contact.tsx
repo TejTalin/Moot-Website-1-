@@ -11,8 +11,14 @@ export const Route = createFileRoute("/contact")({
         content:
           "Email the Meridian Moot Court Society at Ashgrove National Law University about moots, sponsorship or joining the committee.",
       },
-      { property: "og:title", content: "Contact — Meridian Moot Court Society" },
-      { property: "og:description", content: "One email address, and we actually reply." },
+      {
+        property: "og:title",
+        content: "Contact — Meridian Moot Court Society",
+      },
+      {
+        property: "og:description",
+        content: "One email address, and we actually reply.",
+      },
     ],
   }),
   component: Contact,
@@ -33,8 +39,8 @@ function Contact() {
             <Mail className="size-5 text-accent" />
             <h2 className="mt-4 text-2xl">meridian@ashgrovenlu.edu</h2>
             <p className="mt-3 text-sm text-muted-foreground">
-              Registration, rulebook queries, sponsorship, or just curious about mooting —
-              same address for all of it.
+              Registration, rulebook queries, sponsorship, or just curious about
+              mooting — same address for all of it.
             </p>
           </div>
           <div className="rounded-2xl border border-border bg-surface p-8">
@@ -47,7 +53,11 @@ function Contact() {
             </p>
             <div className="mt-6 flex gap-4 text-sm">
               {["Instagram", "LinkedIn", "X"].map((s) => (
-                <a key={s} href="#" className="text-muted-foreground hover:text-accent">
+                <a
+                  key={s}
+                  href="#"
+                  className="text-muted-foreground hover:text-accent"
+                >
                   {s}
                 </a>
               ))}
